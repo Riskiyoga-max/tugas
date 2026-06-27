@@ -1,0 +1,2781 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Coding</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header>
+
+<h1>PORTOFOLIO TUGAS CODING</h1>
+
+</header>
+
+<section class="profil">
+
+<h2>Riski Yoga Saputra</h2>
+<h2>221011401951</h2>
+
+<p>Mahasiswa Teknik Informatika</p>
+
+</section>
+
+<section>
+
+
+<div class="card">
+
+</button>
+
+</div>
+<section>
+
+<h2>Hasil Tugas</h2>
+
+<h2>Pertemuan 1 </h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Biodata</title>
+
+<style>
+
+body{
+    font-family:Arial;
+    background:#f4f4f4;
+    margin:0;
+    padding:30px;
+}
+
+.container{
+    width:500px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h1{
+    text-align:center;
+    color:#2196F3;
+}
+
+table{
+    width:100%;
+    margin-top:20px;
+}
+
+td{
+    padding:8px;
+}
+
+img{
+    display:block;
+    margin:auto;
+    border-radius:50%;
+    width:150px;
+    height:150px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>BIODATA MAHASASISWA</h1>
+
+<img src="https://via.placeholder.com/150" alt="Foto">
+
+<table border="0">
+
+<tr>
+<td>Nama</td>
+<td>: Riski Yoga</td>
+</tr>
+
+<tr>
+<td>NIM</td>
+<td>: 221011401951</td>
+</tr>
+
+<tr>
+<td>Program Studi</td>
+<td>: Teknik Informatika</td>
+</tr>
+
+<tr>
+<td>Universitas</td>
+<td>: Universitas Pamulang</td>
+</tr>
+
+<tr>
+<td>Email</td>
+<td>: rizkyyoga388@gmail.com</td>
+</tr>
+
+<tr>
+<td>No. HP</td>
+<td>: 085819549878</td>
+</tr>
+
+<tr>
+<td>Alamat</td>
+<td>: jakarta selatan</td>
+</tr>
+
+</table>
+
+</div>
+</body>
+</html>
+
+<h2>Pertemuan 2 </h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Program Nilai Mahasiswa</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:500px;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h2{
+    text-align:center;
+    color:#2196F3;
+}
+
+input, select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#2196F3;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1565C0;
+}
+
+#hasil{
+    margin-top:20px;
+    background:#f9f9f9;
+    padding:15px;
+    border-radius:5px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Program Nilai Mahasiswa</h2>
+
+<input type="text" id="nama" placeholder="Nama Mahasiswa">
+
+<input type="text" id="nim" placeholder="NIM">
+
+<select id="jurusan">
+    <option>-- Pilih Jurusan --</option>
+    <option>Teknik Informatika</option>
+    <option>Sistem Informasi</option>
+    <option>Teknik Industri</option>
+    <option>Manajemen</option>
+    <option>Akuntansi</option>
+</select>
+
+<input type="number" id="uts" placeholder="Nilai UTS">
+
+<input type="number" id="uas" placeholder="Nilai UAS">
+
+<button onclick="proses()">Hitung Nilai</button>
+
+<div id="hasil"></div>
+
+</div>
+
+<script>
+
+function proses(){
+
+let nama=document.getElementById("nama").value;
+let nim=document.getElementById("nim").value;
+let jurusan=document.getElementById("jurusan").value;
+
+let uts=parseFloat(document.getElementById("uts").value);
+let uas=parseFloat(document.getElementById("uas").value);
+
+let akhir=(uts+uas)/2;
+
+let grade="";
+let ket="";
+
+if(akhir>=85){
+    grade="A";
+    ket="Lulus";
+}
+else if(akhir>=70){
+    grade="B";
+    ket="Lulus";
+}
+else if(akhir>=60){
+    grade="C";
+    ket="Lulus";
+}
+else if(akhir>=50){
+    grade="D";
+    ket="Tidak Lulus";
+}
+else{
+    grade="E";
+    ket="Tidak Lulus";
+}
+
+document.getElementById("hasil").innerHTML=`
+
+<h3>Hasil Penilaian</h3>
+
+<p><b>Nama :</b> ${nama}</p>
+
+<p><b>NIM :</b> ${nim}</p>
+
+<p><b>Jurusan :</b> ${jurusan}</p>
+
+<p><b>Nilai UTS :</b> ${uts}</p>
+
+<p><b>Nilai UAS :</b> ${uas}</p>
+
+<p><b>Nilai Akhir :</b> ${akhir.toFixed(2)}</p>
+
+<p><b>Grade :</b> ${grade}</p>
+
+<p><b>Keterangan :</b> ${ket}</p>
+
+`;
+
+}
+
+</script>
+
+<h2>Pertemuan 3 </h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Buku Tamu</title>
+
+<style>
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:700px;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h2{
+    text-align:center;
+    color:#2196F3;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#2196F3;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1565C0;
+}
+
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+}
+
+table, th, td{
+    border:1px solid #ccc;
+}
+
+th{
+    background:#2196F3;
+    color:white;
+}
+
+th, td{
+    padding:10px;
+    text-align:center;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>BUKU TAMU</h2>
+
+<input type="text" id="nama" placeholder="Nama Lengkap">
+
+<input type="text" id="alamat" placeholder="Alamat">
+
+<input type="text" id="telepon" placeholder="No. Telepon">
+
+<input type="email" id="email" placeholder="Email">
+
+<textarea id="pesan" placeholder="Pesan"></textarea>
+
+<button onclick="simpan()">Simpan</button>
+
+<table>
+
+<thead>
+
+<tr>
+<th>No</th>
+<th>Nama</th>
+<th>Alamat</th>
+<th>Telepon</th>
+<th>Email</th>
+<th>Pesan</th>
+</tr>
+
+</thead>
+
+<tbody id="dataTamu">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script>
+
+let nomor=1;
+
+function simpan(){
+
+let nama=document.getElementById("nama").value;
+let alamat=document.getElementById("alamat").value;
+let telepon=document.getElementById("telepon").value;
+let email=document.getElementById("email").value;
+let pesan=document.getElementById("pesan").value;
+
+if(nama=="" || alamat=="" || telepon=="" || email=="" || pesan==""){
+
+alert("Semua data harus diisi!");
+
+return;
+
+}
+
+let tabel=document.getElementById("dataTamu");
+
+tabel.innerHTML += `
+<tr>
+<td>${nomor++}</td>
+<td>${nama}</td>
+<td>${alamat}</td>
+<td>${telepon}</td>
+<td>${email}</td>
+<td>${pesan}</td>
+</tr>
+`;
+
+document.getElementById("nama").value="";
+document.getElementById("alamat").value="";
+document.getElementById("telepon").value="";
+document.getElementById("email").value="";
+document.getElementById("pesan").value="";
+
+}
+
+</script>
+
+<h2>Pertemuan 4 </h2>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Tabel Perkalian</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:600px;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h2{
+    text-align:center;
+    color:#2196F3;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#2196F3;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1565C0;
+}
+
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+}
+
+table, th, td{
+    border:1px solid #ccc;
+}
+
+th{
+    background:#2196F3;
+    color:white;
+}
+
+th, td{
+    padding:10px;
+    text-align:center;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h2>TABEL PERKALIAN</h2>
+
+<input type="number" id="angka" placeholder="Masukkan Angka">
+
+<button onclick="buatTabel()">Tampilkan</button>
+
+<table>
+
+<thead>
+
+<tr>
+<th>No</th>
+<th>Perkalian</th>
+<th>Hasil</th>
+</tr>
+
+</thead>
+
+<tbody id="hasil">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script>
+
+function buatTabel(){
+
+let angka = parseInt(document.getElementById("angka").value);
+
+let tabel = "";
+
+for(let i=1; i<=10; i++){
+
+tabel += `
+<tr>
+<td>${i}</td>
+<td>${angka} × ${i}</td>
+<td>${angka*i}</td>
+</tr>
+`;
+
+}
+
+document.getElementById("hasil").innerHTML = tabel;
+
+}
+
+</script>
+
+<h2>Pertemuan 5 </h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Deret Bilangan Ganjil</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:500px;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align:center;
+    color:#2196F3;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#2196F3;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1976D2;
+}
+
+#hasil{
+    margin-top:20px;
+    padding:15px;
+    background:#f9f9f9;
+    border-radius:5px;
+    border:1px solid #ddd;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Deret Bilangan Ganjil</h2>
+
+<input type="number" id="batas" placeholder="Masukkan Batas Bilangan">
+
+<button onclick="tampilGanjil()">Tampilkan</button>
+
+<div id="hasil"></div>
+
+</div>
+
+<script>
+
+function tampilGanjil(){
+
+    let batas = parseInt(document.getElementById("batas").value);
+
+    let hasil = "";
+
+    for(let i = 1; i <= batas; i += 2){
+        hasil += i + " ";
+    }
+
+    document.getElementById("hasil").innerHTML =
+    "<b>Deret Bilangan Ganjil:</b><br>" + hasil;
+
+}
+
+</script>
+
+<h2>Pertemuan 7 </h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Pencarian dan Pengurutan Data Mahasiswa</title>
+
+<style>
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:700px;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align:center;
+    color:#2196F3;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    padding:10px 15px;
+    margin:5px;
+    border:none;
+    border-radius:5px;
+    background:#2196F3;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1565C0;
+}
+
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+}
+
+table, th, td{
+    border:1px solid #ccc;
+}
+
+th{
+    background:#2196F3;
+    color:white;
+}
+
+th, td{
+    padding:10px;
+    text-align:center;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Pencarian dan Pengurutan Data Mahasiswa</h2>
+
+<input type="text" id="cari" placeholder="Cari Nama Mahasiswa">
+
+<button onclick="cariData()">Cari</button>
+<button onclick="urutAZ()">Urut A-Z</button>
+<button onclick="urutZA()">Urut Z-A</button>
+
+<table>
+
+<thead>
+
+<tr>
+<th>No</th>
+<th>Nama</th>
+<th>Jurusan</th>
+</tr>
+
+</thead>
+
+<tbody id="tabelData"></tbody>
+
+</table>
+
+</div>
+
+<script>
+
+let mahasiswa = [
+
+{nama:"Andi", jurusan:"Teknik Informatika"},
+{nama:"Budi", jurusan:"Sistem Informasi"},
+{nama:"Citra", jurusan:"Manajemen"},
+{nama:"Dina", jurusan:"Akuntansi"},
+{nama:"Eko", jurusan:"Teknik Industri"}
+
+];
+
+function tampilData(data){
+
+let isi="";
+
+data.forEach((mhs,index)=>{
+
+isi+=`
+<tr>
+<td>${index+1}</td>
+<td>${mhs.nama}</td>
+<td>${mhs.jurusan}</td>
+</tr>
+`;
+
+});
+
+document.getElementById("tabelData").innerHTML=isi;
+
+}
+
+function cariData(){
+
+let keyword=document.getElementById("cari").value.toLowerCase();
+
+let hasil=mahasiswa.filter(mhs=>
+
+mhs.nama.toLowerCase().includes(keyword)
+
+);
+
+tampilData(hasil);
+
+}
+
+function urutAZ(){
+
+mahasiswa.sort((a,b)=>a.nama.localeCompare(b.nama));
+
+tampilData(mahasiswa);
+
+}
+
+function urutZA(){
+
+mahasiswa.sort((a,b)=>b.nama.localeCompare(a.nama));
+
+tampilData(mahasiswa);
+
+}
+
+tampilData(mahasiswa);
+
+</script>
+
+</body>
+</html>
+
+<h2>Pertemuan 8 </h2>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>CRUD Data Mahasiswa</title>
+
+<style>
+body{
+    font-family:Arial;
+    background:#f4f4f4;
+}
+
+.container{
+    width:700px;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h2{
+    text-align:center;
+    color:#2196F3;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    padding:10px 15px;
+    margin:5px;
+    border:none;
+    border-radius:5px;
+    background:#2196F3;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1565C0;
+}
+
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+}
+
+table,th,td{
+    border:1px solid #ccc;
+}
+
+th{
+    background:#2196F3;
+    color:white;
+}
+
+th,td{
+    padding:10px;
+    text-align:center;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>CRUD Data Mahasiswa</h2>
+
+<input type="text" id="nama" placeholder="Nama Mahasiswa">
+
+<input type="text" id="jurusan" placeholder="Jurusan">
+
+<button onclick="simpan()">Simpan</button>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>No</th>
+<th>Nama</th>
+<th>Jurusan</th>
+<th>Aksi</th>
+
+</tr>
+
+</thead>
+
+<tbody id="data">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script>
+
+let mahasiswa=[];
+let editIndex=-1;
+
+function tampil(){
+
+let isi="";
+
+mahasiswa.forEach((mhs,index)=>{
+
+isi+=`
+<tr>
+
+<td>${index+1}</td>
+
+<td>${mhs.nama}</td>
+
+<td>${mhs.jurusan}</td>
+
+<td>
+
+<button onclick="edit(${index})">Edit</button>
+
+<button onclick="hapus(${index})">Hapus</button>
+
+</td>
+
+</tr>
+`;
+
+});
+
+document.getElementById("data").innerHTML=isi;
+
+}
+
+function simpan(){
+
+let nama=document.getElementById("nama").value;
+let jurusan=document.getElementById("jurusan").value;
+
+if(nama==""||jurusan==""){
+alert("Data belum lengkap");
+return;
+}
+
+if(editIndex==-1){
+
+mahasiswa.push({
+nama:nama,
+jurusan:jurusan
+});
+
+}else{
+
+mahasiswa[editIndex]={
+nama:nama,
+jurusan:jurusan
+};
+
+editIndex=-1;
+
+}
+
+document.getElementById("nama").value="";
+document.getElementById("jurusan").value="";
+
+tampil();
+
+}
+
+function edit(index){
+
+document.getElementById("nama").value=mahasiswa[index].nama;
+document.getElementById("jurusan").value=mahasiswa[index].jurusan;
+
+editIndex=index;
+
+}
+
+function hapus(index){
+
+if(confirm("Yakin ingin menghapus data?")){
+
+mahasiswa.splice(index,1);
+
+tampil();
+
+}
+
+}
+
+</script>
+
+<h2>Pertemuan 9</h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Sistem Autentikasi (Login)</title>
+
+<style>
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:400px;
+    margin:50px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align:center;
+    color:#2196F3;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#2196F3;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1565C0;
+}
+
+#hasil{
+    margin-top:20px;
+    text-align:center;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Login Sistem</h2>
+
+<input type="text" id="username" placeholder="Masukkan Username">
+
+<input type="password" id="password" placeholder="Masukkan Password">
+
+<button onclick="login()">Login</button>
+
+<div id="hasil"></div>
+
+</div>
+
+<script>
+
+function login(){
+
+let user=document.getElementById("username").value;
+let pass=document.getElementById("password").value;
+
+let username="admin";
+let password="12345";
+
+if(user===username && pass===password){
+
+document.getElementById("hasil").innerHTML=
+"<span style='color:green'>Login Berhasil. Selamat Datang, Admin!</span>";
+
+}else{
+
+document.getElementById("hasil").innerHTML=
+"<span style='color:red'>Username atau Password Salah!</span>";
+
+}
+ unsername : admin
+ pass: 12345
+ 
+}
+
+</script>
+<h2>Pertemuan 10</h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Pengelolaan Cookie</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:450px;
+    margin:50px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align:center;
+    color:#2196F3;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border:none;
+    border-radius:5px;
+    background:#2196F3;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1976D2;
+}
+
+#hasil{
+    margin-top:20px;
+    padding:10px;
+    background:#f9f9f9;
+    border-radius:5px;
+    text-align:center;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Pengelolaan Cookie</h2>
+
+<input type="text" id="nama" placeholder="Masukkan Nama">
+
+<button onclick="simpanCookie()">Simpan Cookie</button>
+
+<button onclick="tampilCookie()">Tampilkan Cookie</button>
+
+<button onclick="hapusCookie()">Hapus Cookie</button>
+
+<div id="hasil"></div>
+
+</div>
+
+<script>
+
+// Menyimpan cookie
+function simpanCookie(){
+
+    let nama = document.getElementById("nama").value;
+
+    document.cookie =
+    "username=" + nama + "; max-age=86400; path=/";
+
+    alert("Cookie berhasil disimpan!");
+}
+
+// Menampilkan cookie
+function tampilCookie(){
+
+    let cookie = document.cookie;
+
+    if(cookie==""){
+        document.getElementById("hasil").innerHTML="Cookie belum ada.";
+        return;
+    }
+
+    let data = cookie.split("=");
+
+    document.getElementById("hasil").innerHTML =
+    "Selamat Datang, <b>" + data[1] + "</b>";
+
+}
+
+// Menghapus cookie
+function hapusCookie(){
+
+    document.cookie="username=; max-age=0; path=/";
+
+    document.getElementById("hasil").innerHTML="Cookie berhasil dihapus.";
+
+}
+
+</script>
+<h2>Pertemuan 11</h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Error Handling & Program Errors</title>
+
+<style>
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:500px;
+    margin:50px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align:center;
+    color:#2196F3;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#2196F3;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1565C0;
+}
+
+#hasil{
+    margin-top:20px;
+    padding:15px;
+    background:#f9f9f9;
+    border-radius:5px;
+    text-align:center;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Error Handling & Program Errors</h2>
+
+<input type="text" id="nilai" placeholder="Masukkan Nilai (0 - 100)">
+
+<button onclick="cekNilai()">Proses</button>
+
+<div id="hasil"></div>
+
+</div>
+
+<script>
+
+function cekNilai(){
+
+    let hasil = document.getElementById("hasil");
+
+    try{
+
+        let nilai = document.getElementById("nilai").value;
+
+        if(nilai==""){
+            throw "Nilai tidak boleh kosong!";
+        }
+
+        nilai = Number(nilai);
+
+        if(isNaN(nilai)){
+            throw "Input harus berupa angka!";
+        }
+
+        if(nilai<0 || nilai>100){
+            throw "Nilai harus antara 0 sampai 100!";
+        }
+
+        hasil.innerHTML =
+        "<span style='color:green'>Data valid. Nilai = " + nilai + "</span>";
+
+    }
+
+    catch(error){
+
+        hasil.innerHTML =
+        "<span style='color:red'>Error: " + error + "</span>";
+
+    }
+
+}
+
+</script>
+<h2>Pertemuan 12</h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Penghitungan Nilai Terintegrasi</title>
+
+<style>
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:600px;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h2{
+    text-align:center;
+    color:#2196F3;
+}
+
+input,select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#2196F3;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1565C0;
+}
+
+#hasil{
+    margin-top:20px;
+    background:#f9f9f9;
+    padding:15px;
+    border-radius:5px;
+    border:1px solid #ddd;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Penghitungan Nilai Terintegrasi</h2>
+
+<input type="text" id="nama" placeholder="Nama Mahasiswa">
+
+<input type="text" id="nim" placeholder="NIM">
+
+<select id="jurusan">
+    <option>-- Pilih Jurusan --</option>
+    <option>Teknik Informatika</option>
+    <option>Sistem Informasi</option>
+    <option>Manajemen</option>
+    <option>Akuntansi</option>
+</select>
+
+<input type="number" id="tugas" placeholder="Nilai Tugas">
+
+<input type="number" id="kuis" placeholder="Nilai Kuis">
+
+<input type="number" id="uts" placeholder="Nilai UTS">
+
+<input type="number" id="uas" placeholder="Nilai UAS">
+
+<button onclick="hitung()">Hitung Nilai</button>
+
+<div id="hasil"></div>
+
+</div>
+
+<script>
+
+function hitung(){
+
+let nama=document.getElementById("nama").value;
+let nim=document.getElementById("nim").value;
+let jurusan=document.getElementById("jurusan").value;
+
+let tugas=parseFloat(document.getElementById("tugas").value);
+let kuis=parseFloat(document.getElementById("kuis").value);
+let uts=parseFloat(document.getElementById("uts").value);
+let uas=parseFloat(document.getElementById("uas").value);
+
+let akhir=(tugas*0.20)+(kuis*0.20)+(uts*0.30)+(uas*0.30);
+
+let grade,ket;
+
+if(akhir>=85){
+    grade="A";
+    ket="Lulus";
+}
+else if(akhir>=75){
+    grade="B";
+    ket="Lulus";
+}
+else if(akhir>=65){
+    grade="C";
+    ket="Lulus";
+}
+else if(akhir>=50){
+    grade="D";
+    ket="Tidak Lulus";
+}
+else{
+    grade="E";
+    ket="Tidak Lulus";
+}
+
+document.getElementById("hasil").innerHTML=`
+<h3>Hasil Perhitungan</h3>
+
+<p><b>Nama :</b> ${nama}</p>
+<p><b>NIM :</b> ${nim}</p>
+<p><b>Jurusan :</b> ${jurusan}</p>
+
+<hr>
+
+<p>Nilai Tugas : ${tugas}</p>
+<p>Nilai Kuis : ${kuis}</p>
+<p>Nilai UTS : ${uts}</p>
+<p>Nilai UAS : ${uas}</p>
+
+<hr>
+
+<p><b>Nilai Akhir :</b> ${akhir.toFixed(2)}</p>
+<p><b>Grade :</b> ${grade}</p>
+<p><b>Keterangan :</b> ${ket}</p>
+`;
+
+}
+
+</script>
+
+<h2>Pertemuan 13</h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Manipulasi Database - Update dan Delete</title>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:750px;
+    margin:30px auto;
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h2{
+    text-align:center;
+    color:#2196F3;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    padding:10px 15px;
+    margin:5px;
+    border:none;
+    border-radius:5px;
+    background:#2196F3;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1565C0;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table,th,td{
+    border:1px solid #ccc;
+}
+
+th{
+    background:#2196F3;
+    color:white;
+}
+
+th,td{
+    padding:10px;
+    text-align:center;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Manipulasi Database (Update & Delete)</h2>
+
+<input type="text" id="nama" placeholder="Nama Mahasiswa">
+
+<input type="text" id="jurusan" placeholder="Jurusan">
+
+<button onclick="simpan()">Simpan</button>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>No</th>
+<th>Nama</th>
+<th>Jurusan</th>
+<th>Aksi</th>
+
+</tr>
+
+</thead>
+
+<tbody id="tabel">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script>
+
+let dataMahasiswa=[];
+let indexEdit=-1;
+
+function tampil(){
+
+let isi="";
+
+dataMahasiswa.forEach((item,index)=>{
+
+isi+=`
+<tr>
+
+<td>${index+1}</td>
+
+<td>${item.nama}</td>
+
+<td>${item.jurusan}</td>
+
+<td>
+
+<button onclick="edit(${index})">Update</button>
+
+<button onclick="hapus(${index})">Delete</button>
+
+</td>
+
+</tr>
+`;
+
+});
+
+document.getElementById("tabel").innerHTML=isi;
+
+}
+
+function simpan(){
+
+let nama=document.getElementById("nama").value;
+let jurusan=document.getElementById("jurusan").value;
+
+if(nama=="" || jurusan==""){
+alert("Data belum lengkap!");
+return;
+}
+
+if(indexEdit==-1){
+
+dataMahasiswa.push({
+nama:nama,
+jurusan:jurusan
+});
+
+}else{
+
+dataMahasiswa[indexEdit]={
+nama:nama,
+jurusan:jurusan
+};
+
+indexEdit=-1;
+
+}
+
+document.getElementById("nama").value="";
+document.getElementById("jurusan").value="";
+
+tampil();
+
+}
+
+function edit(index){
+
+document.getElementById("nama").value=dataMahasiswa[index].nama;
+document.getElementById("jurusan").value=dataMahasiswa[index].jurusan;
+
+indexEdit=index;
+
+}
+
+function hapus(index){
+
+if(confirm("Apakah Anda yakin ingin menghapus data?")){
+
+dataMahasiswa.splice(index,1);
+
+tampil();
+
+}
+
+}
+
+</script>
+
+<h2>Pertemuan 14</h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Searching dan Sorting Data Mahasiswa</title>
+
+<style>
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f2f2f2;
+}
+
+.container{
+    width:900px;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h2{
+    text-align:center;
+    color:#1565C0;
+}
+
+input,select{
+
+width:100%;
+padding:10px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:5px;
+box-sizing:border-box;
+
+}
+
+button{
+
+padding:10px 15px;
+margin:5px;
+border:none;
+background:#2196F3;
+color:white;
+border-radius:5px;
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#1565C0;
+
+}
+
+table{
+
+width:100%;
+margin-top:20px;
+border-collapse:collapse;
+
+}
+
+table,th,td{
+
+border:1px solid #ccc;
+
+}
+
+th{
+
+background:#2196F3;
+color:white;
+
+}
+
+th,td{
+
+padding:10px;
+text-align:center;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Searching dan Sorting Data Mahasiswa</h2>
+
+<input type="text" id="nama" placeholder="Nama Mahasiswa">
+
+<input type="text" id="nim" placeholder="NIM">
+
+<select id="jurusan">
+
+<option>Teknik Informatika</option>
+
+<option>Sistem Informasi</option>
+
+<option>Manajemen</option>
+
+<option>Akuntansi</option>
+
+</select>
+
+<button onclick="simpan()">Simpan</button>
+
+<hr>
+
+<input type="text" id="cari" placeholder="Cari Nama Mahasiswa">
+
+<button onclick="cari()">Searching</button>
+
+<button onclick="urutAZ()">Sort A-Z</button>
+
+<button onclick="urutZA()">Sort Z-A</button>
+
+<button onclick="urutNIM()">Sort NIM</button>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>No</th>
+
+<th>Nama</th>
+
+<th>NIM</th>
+
+<th>Jurusan</th>
+
+<th>Aksi</th>
+
+</tr>
+
+</thead>
+
+<tbody id="tabel">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script>
+
+let mahasiswa=[];
+
+let editIndex=-1;
+
+function tampil(data=mahasiswa){
+
+let isi="";
+
+data.forEach((mhs,index)=>{
+
+isi+=`
+
+<tr>
+
+<td>${index+1}</td>
+
+<td>${mhs.nama}</td>
+
+<td>${mhs.nim}</td>
+
+<td>${mhs.jurusan}</td>
+
+<td>
+
+<button onclick="edit(${index})">
+
+Edit
+
+</button>
+
+<button onclick="hapus(${index})">
+
+Hapus
+
+</button>
+
+</td>
+
+</tr>
+
+`;
+
+});
+
+document.getElementById("tabel").innerHTML=isi;
+
+}
+
+function simpan(){
+
+let nama=document.getElementById("nama").value;
+
+let nim=document.getElementById("nim").value;
+
+let jurusan=document.getElementById("jurusan").value;
+
+if(nama==""||nim==""){
+
+alert("Data belum lengkap");
+
+return;
+
+}
+
+if(editIndex==-1){
+
+mahasiswa.push({
+
+nama:nama,
+
+nim:nim,
+
+jurusan:jurusan
+
+});
+
+}else{
+
+mahasiswa[editIndex]={
+
+nama:nama,
+
+nim:nim,
+
+jurusan:jurusan
+
+};
+
+editIndex=-1;
+
+}
+
+document.getElementById("nama").value="";
+document.getElementById("nim").value="";
+
+tampil();
+
+}
+
+function edit(index){
+
+document.getElementById("nama").value=mahasiswa[index].nama;
+
+document.getElementById("nim").value=mahasiswa[index].nim;
+
+document.getElementById("jurusan").value=mahasiswa[index].jurusan;
+
+editIndex=index;
+
+}
+
+function hapus(index){
+
+if(confirm("Hapus data?")){
+
+mahasiswa.splice(index,1);
+
+tampil();
+
+}
+
+}
+
+function cari(){
+
+let keyword=document.getElementById("cari").value.toLowerCase();
+
+let hasil=mahasiswa.filter(mhs=>
+
+mhs.nama.toLowerCase().includes(keyword)
+
+);
+
+tampil(hasil);
+
+}
+
+function urutAZ(){
+
+mahasiswa.sort((a,b)=>
+
+a.nama.localeCompare(b.nama)
+
+);
+
+tampil();
+
+}
+
+function urutZA(){
+
+mahasiswa.sort((a,b)=>
+
+b.nama.localeCompare(a.nama)
+
+);
+
+tampil();
+
+}
+
+function urutNIM(){
+
+mahasiswa.sort((a,b)=>
+
+a.nim.localeCompare(b.nim)
+
+);
+
+tampil();
+
+}
+
+</script>
+
+<h2>Pertemuan 15</h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Transaksi dan Relasi Database</title>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:700px;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h2{
+    text-align:center;
+    color:#1565C0;
+}
+
+input,select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#2196F3;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1565C0;
+}
+
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+}
+
+table,th,td{
+    border:1px solid #ccc;
+}
+
+th{
+    background:#2196F3;
+    color:white;
+}
+
+th,td{
+    padding:10px;
+    text-align:center;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Transaksi dan Relasi Database</h2>
+
+<input type="text" id="pelanggan" placeholder="Nama Pelanggan">
+
+<select id="produk">
+<option value="500000">Laptop Mouse - Rp500.000</option>
+<option value="250000">Keyboard Gaming - Rp250.000</option>
+<option value="150000">Flashdisk 64GB - Rp150.000</option>
+<option value="100000">Headset - Rp100.000</option>
+</select>
+
+<input type="number" id="jumlah" placeholder="Jumlah Barang">
+
+<button onclick="proses()">Proses Transaksi</button>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Nama Pelanggan</th>
+<th>Produk</th>
+<th>Harga</th>
+<th>Jumlah</th>
+<th>Total</th>
+</tr>
+
+</thead>
+
+<tbody id="hasil">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script>
+
+function proses(){
+
+let pelanggan=document.getElementById("pelanggan").value;
+
+let produk=document.getElementById("produk");
+
+let namaProduk=produk.options[produk.selectedIndex].text;
+
+let harga=parseInt(produk.value);
+
+let jumlah=parseInt(document.getElementById("jumlah").value);
+
+if(pelanggan=="" || isNaN(jumlah) || jumlah<=0){
+
+alert("Lengkapi data transaksi!");
+
+return;
+
+}
+
+let total=harga*jumlah;
+
+document.getElementById("hasil").innerHTML=`
+
+<tr>
+
+<td>${pelanggan}</td>
+
+<td>${namaProduk}</td>
+
+<td>Rp ${harga.toLocaleString()}</td>
+
+<td>${jumlah}</td>
+
+<td><b>Rp ${total.toLocaleString()}</b></td>
+
+</tr>
+
+`;
+
+}
+
+</script>
+
+<h2>Pertemuan 16</h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Session Menggunakan sessionStorage</title>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:450px;
+    margin:50px auto;
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align:center;
+    color:#2196F3;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    background:#2196F3;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1565C0;
+}
+
+#hasil{
+    margin-top:20px;
+    padding:15px;
+    background:#f9f9f9;
+    border-radius:5px;
+    text-align:center;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Session Menggunakan sessionStorage</h2>
+
+<input type="text" id="nama" placeholder="Masukkan Nama">
+
+<button onclick="login()">Login</button>
+
+<button onclick="cekSession()">Cek Session</button>
+
+<button onclick="logout()">Logout</button>
+
+<div id="hasil"></div>
+
+</div>
+
+<script>
+
+function login(){
+
+let nama=document.getElementById("nama").value;
+
+if(nama==""){
+
+alert("Masukkan nama terlebih dahulu!");
+
+return;
+
+}
+
+sessionStorage.setItem("username",nama);
+
+document.getElementById("hasil").innerHTML=
+"Login berhasil.<br>Selamat datang <b>"+nama+"</b>";
+
+}
+
+function cekSession(){
+
+let user=sessionStorage.getItem("username");
+
+if(user){
+
+document.getElementById("hasil").innerHTML=
+"Session aktif.<br>Halo <b>"+user+"</b>";
+
+}else{
+
+document.getElementById("hasil").innerHTML=
+"Tidak ada session yang aktif.";
+
+}
+
+}
+
+function logout(){
+
+sessionStorage.removeItem("username");
+
+document.getElementById("hasil").innerHTML=
+"Session telah dihapus. Anda telah logout.";
+
+}
+
+window.onload=function(){
+
+cekSession();
+
+}
+
+</script>
+
+<h2>Pertemuan 17</h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Cookies</title>
+
+<style>
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f2f2f2;
+}
+
+.container{
+    width:450px;
+    margin:50px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h2{
+    text-align:center;
+    color:#2196F3;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    background:#2196F3;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1565C0;
+}
+
+#hasil{
+    margin-top:20px;
+    text-align:center;
+    font-weight:bold;
+    color:#333;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Login Menggunakan Cookie</h2>
+
+<input type="text" id="nama" placeholder="Masukkan Nama">
+
+<button onclick="login()">Login</button>
+
+<button onclick="cekCookie()">Cek Cookie</button>
+
+<button onclick="logout()">Logout</button>
+
+<div id="hasil"></div>
+
+</div>
+
+<script>
+
+function setCookie(nama,nilai,hari){
+
+let tanggal=new Date();
+
+tanggal.setTime(tanggal.getTime()+(hari*24*60*60*1000));
+
+let expires="expires="+tanggal.toUTCString();
+
+document.cookie=nama+"="+nilai+";"+expires+";path=/";
+
+}
+
+function getCookie(nama){
+
+let cari=nama+"=";
+
+let cookie=document.cookie.split(";");
+
+for(let i=0;i<cookie.length;i++){
+
+let c=cookie[i].trim();
+
+if(c.indexOf(cari)==0){
+
+return c.substring(cari.length,c.length);
+
+}
+
+}
+
+return "";
+
+}
+
+function login(){
+
+let nama=document.getElementById("nama").value;
+
+if(nama==""){
+
+alert("Masukkan nama!");
+
+return;
+
+}
+
+setCookie("username",nama,1);
+
+document.getElementById("hasil").innerHTML=
+"Login berhasil.<br>Selamat datang <b>"+nama+"</b>";
+
+}
+
+function cekCookie(){
+
+let user=getCookie("username");
+
+if(user!=""){
+
+document.getElementById("hasil").innerHTML=
+"Cookie ditemukan.<br>Halo <b>"+user+"</b>";
+
+}else{
+
+document.getElementById("hasil").innerHTML=
+"Cookie tidak ditemukan.";
+
+}
+
+}
+
+function logout(){
+
+document.cookie="username=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+
+document.getElementById("hasil").innerHTML=
+"Cookie berhasil dihapus.";
+
+}
+
+window.onload=function(){
+
+cekCookie();
+
+}
+
+</script>
+<h2>Pertemuan 18</h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Error Handling Lanjutan</title>
+
+<style>
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:600px;
+    margin:40px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h2{
+    text-align:center;
+    color:#2196F3;
+}
+
+input,select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#2196F3;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1565C0;
+}
+
+#hasil{
+    margin-top:20px;
+    padding:15px;
+    border-radius:5px;
+    background:#f9f9f9;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Error Handling Form Mahasiswa</h2>
+
+<input type="text" id="nama" placeholder="Nama Mahasiswa">
+
+<input type="text" id="nim" placeholder="NIM">
+
+<select id="jurusan">
+
+<option value="">--Pilih Jurusan--</option>
+
+<option>Teknik Informatika</option>
+
+<option>Sistem Informasi</option>
+
+<option>Manajemen</option>
+
+<option>Akuntansi</option>
+
+</select>
+
+<input type="number" id="nilai" placeholder="Nilai Akhir">
+
+<button onclick="proses()">Proses Data</button>
+
+<div id="hasil"></div>
+
+</div>
+
+<script>
+
+function proses(){
+
+let hasil=document.getElementById("hasil");
+
+hasil.innerHTML="";
+
+try{
+
+let nama=document.getElementById("nama").value.trim();
+let nim=document.getElementById("nim").value.trim();
+let jurusan=document.getElementById("jurusan").value;
+let nilai=parseFloat(document.getElementById("nilai").value);
+
+if(nama=="")
+throw "Nama belum diisi.";
+
+if(nim=="")
+throw "NIM belum diisi.";
+
+if(isNaN(nim))
+throw "NIM harus berupa angka.";
+
+if(jurusan=="")
+throw "Jurusan belum dipilih.";
+
+if(isNaN(nilai))
+throw "Nilai belum diisi.";
+
+if(nilai<0 || nilai>100)
+throw "Nilai harus antara 0 - 100.";
+
+let status=(nilai>=75)?"LULUS":"TIDAK LULUS";
+
+hasil.innerHTML=`
+<h3 style="color:green;">Data Berhasil Diproses</h3>
+
+<p><b>Nama :</b> ${nama}</p>
+
+<p><b>NIM :</b> ${nim}</p>
+
+<p><b>Jurusan :</b> ${jurusan}</p>
+
+<p><b>Nilai :</b> ${nilai}</p>
+
+<p><b>Status :</b> ${status}</p>
+`;
+
+}
+
+catch(error){
+
+hasil.innerHTML=
+"<h3 style='color:red;'>Error</h3><p>"+error+"</p>";
+
+}
+
+finally{
+
+console.log("Proses selesai.");
+
+}
+
+}
+
+</script>
+<h2>Pertemuan 19</h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Login System</title>
+
+<link rel="stylesheet" href="p19.css">
+
+</head>
+
+<body>
+
+<div class="login-box">
+
+<div class="logo">
+
+🎓
+
+</div>
+
+<h1>Student Login</h1>
+
+<p>Silakan login untuk mengakses Portofolio Tugas Coding.</p>
+
+<input type="text"
+id="username"
+placeholder="Username">
+
+<input type="password"
+id="password"
+placeholder="Password">
+
+<button onclick="login()">
+
+Masuk
+
+</button>
+
+<p id="hasil"></p>
+
+</div>
+
+<script src="p19.js"></script>
+
+</body>
+</html>
+</body>
+</html>
+</body>
+</html>
+
+</body>
+</html>
+</body>
+</html>
+
+<iframe id="hasil" width="100%" height="600"></iframe>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

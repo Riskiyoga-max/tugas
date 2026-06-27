@@ -1,0 +1,225 @@
+/* ===== RESET & BASE ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: #2196F3;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* ===== BIODATA / PROFIL ===== */
+.profil {
+    text-align: center;
+    padding: 20px;
+}
+
+/* ===== GRID DAFTAR TUGAS ===== */
+#daftarTugas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+/* ===== CARD UMUM (dipakai di daftar tugas & biodata) ===== */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .15);
+    text-align: center;
+}
+
+.card h2 {
+    text-align: center;
+    color: #1E88E5;
+    margin-top: 0;
+}
+
+/* ===== BUTTON ===== */
+button {
+    background: #2196F3;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1565C0;
+}
+
+/* ===== IFRAME UMUM (di luar .card, contoh: preview langsung) ===== */
+iframe {
+    width: 95%;
+    height: 500px;
+    margin: 20px;
+    border: 1px solid gray;
+    border-radius: 6px;
+    display: block;
+}
+
+/* ===== WRAPPER KHUSUS HALAMAN TUGAS ===== */
+.tugas {
+    width: 95%;
+    margin: auto;
+}
+
+/* iframe di dalam .card pada halaman tugas dibuat full width tanpa border kasar */
+.card iframe {
+    width: 100%;
+    height: 650px;
+    border: none;
+    border-radius: 10px;
+    margin: 0;
+
+    *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:linear-gradient(135deg,#3b82f6,#8b5cf6,#ec4899);
+
+}
+
+.login-box{
+
+width:420px;
+
+padding:40px;
+
+background:rgba(255,255,255,.15);
+
+backdrop-filter:blur(20px);
+
+border-radius:25px;
+
+box-shadow:0 10px 40px rgba(0,0,0,.3);
+
+text-align:center;
+
+color:white;
+
+}
+
+.logo{
+
+width:90px;
+
+height:90px;
+
+margin:auto;
+
+background:white;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:45px;
+
+margin-bottom:20px;
+
+}
+
+h1{
+
+margin-bottom:10px;
+
+font-size:35px;
+
+}
+
+p{
+
+margin-bottom:25px;
+
+font-size:18px;
+
+}
+
+input{
+
+width:100%;
+
+padding:15px;
+
+margin:10px 0;
+
+border:none;
+
+border-radius:10px;
+
+font-size:17px;
+
+outline:none;
+
+}
+
+button{
+
+width:100%;
+
+padding:15px;
+
+margin-top:20px;
+
+border:none;
+
+border-radius:10px;
+
+font-size:20px;
+
+font-weight:bold;
+
+background:#2563eb;
+
+color:white;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+button:hover{
+
+background:#1d4ed8;
+
+transform:translateY(-3px);
+
+}
+
+#hasil{
+
+margin-top:20px;
+
+font-size:18px;
+
+font-weight:bold;
+
+}
+}
